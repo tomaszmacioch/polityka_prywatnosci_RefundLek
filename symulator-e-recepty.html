@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polityka prywatności – Symulator e-recepty</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 24px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #202124;
+            background: #f7f8fa;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 32px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #12436f;
+        }
+
+        h1 {
+            line-height: 1.25;
+        }
+
+        a {
+            color: #12436f;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+        }
+
+        th, td {
+            border: 1px solid #d6dbe1;
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #eef3f8;
+        }
+
+        .en {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 2px solid #d6dbe1;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            main {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<main>
+
+<h1>Polityka prywatności programu „Symulator e-recepty”</h1>
+
+<p><strong>Data ostatniej aktualizacji: 19 grudnia 2026 r.</strong></p>
+
+<p><a href="#en">English version below</a></p>
+
+<h2>1. Informacje ogólne</h2>
+
+<p>
+Niniejsza polityka prywatności opisuje, jakie dane przetwarza program
+„Symulator e-recepty” dla systemu Windows, zwany dalej „Programem”.
+</p>
+
+<p>
+Administratorem danych przetwarzanych w związku z licencjonowaniem Programu
+jest Tomasz Macioch (TomMacMed).
+Kontakt w sprawach dotyczących prywatności:
+<strong>tomasz.macioch@tommacmed.com</strong>.
+</p>
+
+<h2>2. Przeznaczenie Programu</h2>
+
+<p>
+Program jest narzędziem szkoleniowym dla studentów kierunków medycznych
+i farmaceutycznych. Służy do nauki wystawiania recept elektronicznych
+na fikcyjnych pacjentach.
+</p>
+
+<p>
+Program nie łączy się z Systemem e-Zdrowie (P1), nie wystawia prawdziwych
+recept i nie służy do diagnozowania ani leczenia.
+</p>
+
+<p>
+Korzystanie z Programu wymaga licencji udzielonej uczelni
+(kod aktywacyjny albo plik licencji pracowni komputerowej).
+</p>
+
+<h2>3. Konta użytkowników i dane uczestników szkolenia</h2>
+
+<p>
+Program nie umożliwia tworzenia kont użytkowników i nie wymaga podawania
+imienia i nazwiska, adresu e-mail, numeru telefonu ani innych danych
+identyfikujących osobę korzystającą z Programu.
+</p>
+
+<p>
+Pacjenci dostępni w Programie są fikcyjni. Recepty wystawiane w ramach
+ćwiczeń są zapisywane wyłącznie lokalnie na komputerze użytkownika
+i nie są przesyłane do administratora ani do żadnego innego podmiotu.
+Wydruki recept są zapisywane jako pliki PDF na komputerze użytkownika.
+</p>
+
+<h2>4. Dane przetwarzane w związku z licencją</h2>
+
+<p>
+W celu sprawdzenia, czy licencja jest ważna, oraz przestrzegania limitu
+komputerów przypisanego do licencji, Program łączy się z serwerem
+licencji administratora działającym w usłudze Google Apps Script
+(Google LLC). Przekazywane są wyłącznie:
+</p>
+
+<table>
+    <tr><th>Dane</th><th>Cel</th></tr>
+    <tr>
+        <td>kod aktywacyjny albo treść pliku licencji pracowni</td>
+        <td>sprawdzenie ważności licencji; serwer przechowuje kod
+            wyłącznie w postaci skrótu kryptograficznego (SHA-256)</td>
+    </tr>
+    <tr>
+        <td>identyfikator instalacji – skrót kryptograficzny (SHA-256)
+            wyliczony z identyfikatora systemu Windows; nie pozwala odtworzyć
+            tego identyfikatora</td>
+        <td>przestrzeganie limitu komputerów na kod oraz limitu stanowisk
+            pracowni</td>
+    </tr>
+    <tr>
+        <td>numer wersji Programu, data i godzina połączenia</td>
+        <td>obsługa techniczna i bezpieczeństwo</td>
+    </tr>
+</table>
+
+<p>
+Przy każdym połączeniu Google może automatycznie otrzymywać standardowe
+dane techniczne, w szczególności adres IP urządzenia. Administrator
+nie zapisuje adresów IP w swoich rejestrach licencji.
+</p>
+
+<p>
+Podstawą przetwarzania jest prawnie uzasadniony interes administratora
+polegający na zapewnieniu korzystania z Programu zgodnie z licencją
+(art. 6 ust. 1 lit. f RODO).
+</p>
+
+<p>
+Dane związane z licencją są przechowywane przez okres obowiązywania licencji
+i nie dłużej niż 12 miesięcy po jej wygaśnięciu.
+</p>
+
+<h2>5. Pobieranie danych Programu</h2>
+
+<p>
+Program pobiera zaszyfrowane dane szkoleniowe (bazę leków z Rejestru
+Produktów Leczniczych i obwieszczenia refundacyjnego, słowniki, ankiety,
+fikcyjnych pacjentów) z repozytorium GitHub administratora, z adresu
+w domenie <code>raw.githubusercontent.com</code>. W związku z tym
+połączeniem GitHub może automatycznie otrzymywać standardowe dane
+techniczne, takie jak adres IP, data i godzina połączenia oraz informacje
+techniczne dotyczące żądania. Zasady przetwarzania tych danych określa
+polityka prywatności GitHub.
+</p>
+
+<p>
+Na żądanie użytkownika Program może otworzyć Charakterystykę Produktu
+Leczniczego lub ulotkę leku z publicznych rejestrów (Rejestr Produktów
+Leczniczych, Europejska Agencja Leków). W takim przypadku łączy się
+z serwisem danego rejestru.
+</p>
+
+<h2>6. Usługi analityczne i reklamowe</h2>
+
+<p>
+Program nie korzysta z narzędzi analitycznych, reklamowych ani narzędzi
+śledzących aktywność użytkowników. Wpisywane w Programie hasła wyszukiwania
+i treść ćwiczeń są przetwarzane lokalnie i nie są przesyłane
+do administratora.
+</p>
+
+<h2>7. Przechowywanie lokalne i usuwanie danych</h2>
+
+<p>
+Program zapisuje na komputerze użytkownika: pobrane dane szkoleniowe,
+informację o licencji oraz wystawione w ćwiczeniach recepty. Dane te można
+usunąć, odinstalowując Program albo resetując go w ustawieniach systemu
+Windows (Aplikacje → Zainstalowane aplikacje → Symulator e-recepty →
+Opcje zaawansowane → Resetuj).
+</p>
+
+<h2>8. Prawa użytkownika</h2>
+
+<p>
+Użytkownikowi przysługuje prawo dostępu do danych, ich sprostowania,
+usunięcia, ograniczenia przetwarzania, wniesienia sprzeciwu oraz skargi
+do Prezesa Urzędu Ochrony Danych Osobowych. Ponieważ administrator
+nie zna tożsamości użytkowników, w celu realizacji tych praw należy
+podać kod aktywacyjny, którego dotyczy żądanie.
+</p>
+
+<h2>9. Bezpieczeństwo</h2>
+
+<p>
+Wszystkie połączenia Programu odbywają się z wykorzystaniem protokołu HTTPS.
+Dane szkoleniowe są dodatkowo szyfrowane (AES-256-GCM), a licencje są
+podpisywane cyfrowo.
+</p>
+
+<h2>10. Dzieci</h2>
+
+<p>
+Program jest przeznaczony dla studentów i nauczycieli akademickich.
+Administrator nie zbiera świadomie danych osobowych dzieci.
+</p>
+
+<h2>11. Zewnętrzne platformy</h2>
+
+<p>
+Program jest dystrybuowany za pośrednictwem Microsoft Store. Dane
+przetwarzane bezpośrednio przez Microsoft w związku z pobraniem, instalacją
+lub aktualizacją Programu podlegają zasadom prywatności Microsoft.
+Administrator nie ma wpływu na zakres ani sposób przetwarzania tych danych.
+</p>
+
+<h2>12. Zmiany polityki prywatności</h2>
+
+<p>
+Polityka prywatności może zostać zaktualizowana w przypadku zmiany sposobu
+działania Programu, wykorzystywanych usług zewnętrznych albo obowiązujących
+wymagań prawnych.
+</p>
+
+<h2>Kontakt</h2>
+
+<p>
+Pytania dotyczące prywatności można kierować na adres:
+<strong>tomasz.macioch@tommacmed.com</strong>.
+</p>
+
+<div class="en" id="en">
+
+<h1>Privacy Policy – “Symulator e-recepty”</h1>
+
+<p><strong>Last updated: 19 December 2026</strong></p>
+
+<p>
+“Symulator e-recepty” (the “Program”) is a Windows training program
+for medical and pharmacy students that simulates issuing electronic
+prescriptions for fictitious patients. It does not connect to the Polish
+e-Health system (P1) and does not issue real prescriptions. Use of the
+Program requires a license granted to a university.
+</p>
+
+<p>
+<strong>Controller:</strong> Tomasz Macioch (TomMacMed),
+contact: <strong>tomasz.macioch@tommacmed.com</strong>.
+</p>
+
+<p>
+<strong>No accounts, no personal details.</strong> The Program does not
+create user accounts and does not ask for a name, e-mail address, phone
+number or any other identifying data. Patients are fictitious; prescriptions
+created in exercises and PDF printouts stay on the user’s computer.
+</p>
+
+<p>
+<strong>License verification.</strong> To check license validity and
+enforce the per-code computer limit and the computer-lab seat limit,
+the Program contacts the controller’s license server running on Google Apps
+Script (Google LLC) and sends only: the activation code or lab license file
+(stored on the server only as a SHA-256 hash), an installation identifier
+(a SHA-256 hash derived from the Windows machine identifier, which cannot
+be reversed), the Program version and the time of the request. Google may
+automatically receive standard technical data such as the IP address;
+the controller does not record IP addresses. Legal basis: the controller’s
+legitimate interest in license compliance (Art. 6(1)(f) GDPR). License data
+are kept for the license term and no longer than 12 months after it expires.
+</p>
+
+<p>
+<strong>Data downloads.</strong> The Program downloads encrypted training
+data from the controller’s GitHub repository
+(<code>raw.githubusercontent.com</code>). GitHub may receive standard
+technical data (e.g. IP address) under its own privacy policy. On request
+the Program opens drug leaflets from public registries.
+</p>
+
+<p>
+<strong>No analytics or advertising.</strong> Search terms and exercise
+content are processed locally and are never sent to the controller.
+</p>
+
+<p>
+<strong>Deletion and rights.</strong> Local data can be removed by
+uninstalling or resetting the Program in Windows settings. Users may
+exercise their GDPR rights (access, rectification, erasure, restriction,
+objection, complaint to the Polish supervisory authority, UODO) by
+contacting the controller and quoting the activation code concerned.
+</p>
+
+<p>
+<strong>Security.</strong> All connections use HTTPS; training data are
+encrypted (AES-256-GCM) and licenses are digitally signed.
+</p>
+
+<p>
+<strong>Microsoft Store.</strong> Data processed by Microsoft in connection
+with downloading, installing or updating the Program are governed by
+Microsoft’s privacy policy.
+</p>
+
+</div>
+
+</main>
+</body>
+</html>
